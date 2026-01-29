@@ -31,7 +31,6 @@ exports.scanEvent = async (req, res) => {
       });
     }
 
-    // ✅ Increment safely
     event.scannedCount += 1;
     await event.save();
 

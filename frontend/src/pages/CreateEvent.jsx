@@ -16,7 +16,6 @@ export default function CreateEvent() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    // ❗ SAME VALIDATION — NOT TOUCHED
     if (!Object.values(form).every(Boolean)) {
       toast.error("All fields are required");
       return;
@@ -39,7 +38,6 @@ export default function CreateEvent() {
       >
         <h2 className="text-xl font-bold">Create Event</h2>
 
-        {/* SAME INPUTS — NOT CHANGED */}
         <input
           placeholder="Event Name"
           className="w-full border p-2 rounded"
@@ -76,7 +74,6 @@ export default function CreateEvent() {
           Create Event
         </button>
 
-        {/* ✅ ONLY QR PART FIXED */}
         {eventId && (
           <div className="mt-4 text-center">
             <QRCodeCanvas
